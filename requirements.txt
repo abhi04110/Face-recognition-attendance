@@ -1,0 +1,17 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+psycopg2-binary
+pgvector
+python-multipart
+python-dotenv
+opencv-python
+numpy
+insightface
+onnxruntime
+langchain
+langchain-google-genai
+langchain-groq
+langchain-openai
+pyjwt
+bcrypt

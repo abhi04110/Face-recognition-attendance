@@ -1,0 +1,29 @@
+# Virtual environments
+env/
+venv/
+.venv/
+
+# Environment variables & secrets
+.env
+.env.*
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Local uploads & runtime data
+uploads/*
+!uploads/.gitkeep
+
+# Databases
+*.db
+*.sqlite
+*.sqlite3
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
